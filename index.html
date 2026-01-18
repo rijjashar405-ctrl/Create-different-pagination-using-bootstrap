@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Ultra Modern Pagination</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            min-height: 100vh;
+            background: radial-gradient(circle at top left, #6a11cb, #2575fc);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 30px;
+        }
+
+        /* Glass Card */
+        .glass {
+            background: rgba(255, 255, 255, 0.15);
+            backdrop-filter: blur(20px);
+            border-radius: 24px;
+            padding: 40px;
+            width: 100%;
+            max-width: 700px;
+            box-shadow: 0 30px 60px rgba(0, 0, 0, 0.25);
+            color: #fff;
+        }
+
+        h3 {
+            font-weight: 700;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        /* Pagination Base */
+        .pagination {
+            gap: 10px;
+        }
+
+        .page-link {
+            border: none;
+            min-width: 44px;
+            height: 44px;
+            border-radius: 14px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: rgba(255, 255, 255, 0.18);
+            color: #fff;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+        }
+
+        .page-link:hover {
+            transform: translateY(-4px) scale(1.05);
+            background: rgba(255, 255, 255, 0.35);
+        }
+
+        /* Neon Active */
+        .page-item.active .page-link {
+            background: linear-gradient(135deg, #00f2fe, #4facfe);
+            box-shadow: 0 0 25px rgba(79, 172, 254, 0.9);
+            color: #000;
+        }
+
+        /* Circle Pagination */
+        .circle .page-link {
+            border-radius: 50%;
+        }
+
+        /* Minimal Pagination */
+        .minimal .page-link {
+            background: transparent;
+            box-shadow: none;
+            border: 1px solid rgba(255, 255, 255, 0.4);
+        }
+
+        .minimal .page-link:hover {
+            background: #fff;
+            color: #000;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="glass">
+
+        <h3>Ultra-Modern Pagination</h3>
+
+        <!-- Neon Glass -->
+        <p class="fw-semibold">Neon Glass</p>
+        <nav>
+            <ul class="pagination justify-content-center">
+                <li class="page-item"><a class="page-link">‹</a></li>
+                <li class="page-item active"><a class="page-link">1</a></li>
+                <li class="page-item"><a class="page-link">2</a></li>
+                <li class="page-item"><a class="page-link">3</a></li>
+                <li class="page-item"><a class="page-link">›</a></li>
+            </ul>
+        </nav>
+
+        <!-- Circle Style -->
+        <p class="fw-semibold mt-4">Circle Style</p>
+        <nav>
+            <ul class="pagination justify-content-center circle">
+                <li class="page-item active"><a class="page-link">01</a></li>
+                <li class="page-item"><a class="page-link">02</a></li>
+                <li class="page-item"><a class="page-link">03</a></li>
+            </ul>
+        </nav>
+
+        <!-- Minimal -->
+        <p class="fw-semibold mt-4">Minimal Modern</p>
+        <nav>
+            <ul class="pagination justify-content-center minimal">
+                <li class="page-item"><a class="page-link">Prev</a></li>
+                <li class="page-item active"><a class="page-link">2</a></li>
+                <li class="page-item"><a class="page-link">Next</a></li>
+            </ul>
+        </nav>
+
+    </div>
+
+</body>
+
+</html>
